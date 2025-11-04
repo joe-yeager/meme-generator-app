@@ -1,0 +1,7 @@
+{
+  "uid": "settings-MemeGenerator",
+  "type": "settings",
+  "config": {
+    "entrypoint": "/app/settings/SettingsPage.tsx"
+  }
+}
